@@ -6,6 +6,7 @@ import java.util.Scanner;
 public class ejer5 {
 
 	public static void main(String[] args) {
+		System.out.println("Cifrado cesar creado perfectamente crak");
 
 		int tamannoBuffer = 1024*16;
 		byte [] buffer = new byte[tamannoBuffer];
